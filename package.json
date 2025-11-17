@@ -11,7 +11,7 @@
     "docs:build": "vuepress build docs"
   },
   "devDependencies": {
-    "vuepress": "^2.0.0-beta.24"
+    "vuepress": "^2.0.0-rc.26"
   },
   "dependencies": {
     "glob": "^7.1.7"
